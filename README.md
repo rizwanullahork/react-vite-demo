@@ -1,8 +1,8 @@
-# React + Vite Starter
+# React + Vite Starter ⚛️
 
 A simple and modern React application powered by Vite. This project provides a clean starting point for building fast and responsive web applications.
 
-## 🚀 Features
+## ✨ Features
 
 - React for building user interfaces
 - Vite for fast development and optimized builds
@@ -16,32 +16,6 @@ A simple and modern React application powered by Vite. This project provides a c
 - **Build Tool:** Vite
 - **Code Quality:** ESLint
 
-## 📦 Installation
-
-Clone the repository:
-
-```bash
-git clone https://github.com/rizwanullahork/react-vite-starter.git
-```
-
-Navigate to the project directory:
-
-```bash
-cd react-vite-starter
-```
-
-Install dependencies:
-
-```bash
-npm install
-```
-
-Start the development server:
-
-```bash
-npm run dev
-```
-
 ## 🏗️ Build
 
 To create a production build:
@@ -54,3 +28,6 @@ npm run build
 
 **GitHub:** https://github.com/rizwanullahork
 
+## 📄 License
+
+This project is available for learning and personal use.
